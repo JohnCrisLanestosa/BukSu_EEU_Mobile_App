@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BukSu_EEU</string>
+    <string name="login_prompt">Don\'t have an account? &lt;font color="#4285F4"&gt;&lt;b&gt;Register&lt;/b&gt;&lt;/font&gt;</string>
+    <string name="register_prompt">Already have an account? &lt;font color="#4285F4"&gt;&lt;b&gt;Login&lt;/b&gt;&lt;/font&gt;</string>
+</resources>
